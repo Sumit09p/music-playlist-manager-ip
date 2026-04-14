@@ -1,0 +1,43 @@
+.player {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 20px;
+}
+
+/* LEFT */
+.info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.image {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+}
+
+/* TEXT */
+.artist {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* BUTTON */
+.button {
+  background: #2563eb;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+
+  transition: transform 0.15s ease;
+}
+
+.button:hover {
+  transform: scale(1.05);
+}
